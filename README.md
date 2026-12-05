@@ -16,3 +16,4 @@ Independent **AI content creator & builder** based in China.
 ## Links
 
 - GitHub: https://github.com/he-dev-ai
+- X: https://x.com/yao_10086
